@@ -1,0 +1,53 @@
+*{
+    font-family: 'Segoe UI';
+    font-size: medium;
+}
+.App{
+    direction: rtl;
+    display: flex;
+    justify-content: center;
+}
+input,select{
+    height: 18px;
+    width: 200px;
+    direction: rtl;
+    border: solid,2px,rgb(76,100,76);
+    border-radius: 4px;
+}
+select{
+    height: 25px;
+    width: 210px;
+}
+input[type=date]{
+    height: 23px;
+    width: 205px;    
+}
+.mainDiv{
+    /* background-color: rgb(143, 119, 98); */
+    border: solid 3px rgb(76, 100, 76);
+    border-radius: 4px;
+    width: 50%;
+    margin: 4px;
+    padding: 4px;
+    height: 96vh;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: space-between;
+    justify-content: space-around;
+}
+button{
+    height: 30px;
+    width: 50px;
+    border: solid,2px,rgb(76,100,76);
+    border-radius: 4px;
+}
+.stepDiv,.btnDiv{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+h1{
+    font-size: x-large;
+    color: rgb(76, 100, 76);
+    text-decoration: underline;
+}
